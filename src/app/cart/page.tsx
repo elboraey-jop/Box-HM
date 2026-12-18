@@ -270,7 +270,7 @@ export default function CartPage() {
                         type="text"
                         value={promoInput}
                         onChange={(e) => setPromoInput(e.target.value)}
-                        placeholder="BOX10"
+                        placeholder="SPRINT10"
                         dir="ltr"
                         className="flex-1 h-10 px-3 bg-[var(--paper)] border border-[var(--ink)] text-xs font-num uppercase"
                       />

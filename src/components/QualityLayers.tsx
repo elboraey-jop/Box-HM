@@ -67,7 +67,7 @@ export function QualityLayers() {
           <h2 className="text-3xl sm:text-5xl md:text-6xl font-black leading-tight">
             ليه تختار{" "}
             <span dir="ltr" className="text-[var(--accent)]">
-              BOX &amp; HM
+              Sprint
             </span>
             ؟
           </h2>

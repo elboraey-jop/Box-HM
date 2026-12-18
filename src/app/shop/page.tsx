@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { ShopClient } from "@/components/ShopClient";
 
 export const metadata: Metadata = {
-  title: "المتجر | BOX & HM — كل الشوزات الرجالي",
+  title: "المتجر | Sprint — كل الشوزات الرجالي",
   description:
-    "تصفح جميع موديلات الشوزات الرجالي في متجر BOX & HM مع فلترة بالمقاس والبراند والسعر.",
+    "تصفح جميع موديلات الشوزات الرجالي في متجر Sprint مع فلترة بالمقاس والبراند والسعر.",
 };
 
 export default function ShopPage() {

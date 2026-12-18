@@ -4,9 +4,9 @@ import { BranchesAndStory } from "@/components/BranchesAndStory";
 import { QualityLayers } from "@/components/QualityLayers";
 
 export const metadata: Metadata = {
-  title: "عن BOX & HM | قصتنا ومعايير الجودة",
+  title: "عن Sprint | قصتنا ومعايير الجودة",
   description:
-    "تعرف على قصة BOX & HM في سمنود — الغربية ومعايير اختيار الشوزات الرجالي والفحص قبل الشحن.",
+    "تعرف على قصة Sprint في سمنود — الغربية ومعايير اختيار الشوزات الرجالي والفحص قبل الشحن.",
 };
 
 export default function AboutPage() {

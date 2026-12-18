@@ -15,7 +15,7 @@ function SuccessContent() {
   const order = orders.find((o) => o.id === orderId) || orders[0];
 
   const whatsappText = order
-    ? `السلام عليكم، تم تأكيد أوردر رقم ${order.id} من موقع BOX & HM
+    ? `السلام عليكم، تم تأكيد أوردر رقم ${order.id} من موقع Sprint
 الاسم: ${order.customerName}
 الموبايل: ${order.customerPhone}
 العنوان: ${order.governorate} - ${order.city} (${order.address})
@@ -27,7 +27,7 @@ ${order.items
   )
   .join("\n")}
 الإجمالي النهائي: ${formatNumber(order.total)} EGP`
-    : "السلام عليكم، أستفسر عن طلبي من موقع BOX & HM";
+    : "السلام عليكم، أستفسر عن طلبي من موقع Sprint";
 
   const waUrl = `https://wa.me/${STORE_INFO.whatsappNumber}?text=${encodeURIComponent(
     whatsappText
@@ -42,13 +42,13 @@ ${order.items
             dir="ltr"
             className="font-num inline-block px-3 py-1 bg-[var(--ink)] text-[var(--paper)] text-xs font-bold"
           >
-            {order?.id || "BHM-NEW"}
+            {order?.id || "SPR-NEW"}
           </span>
           <h1 className="text-2xl sm:text-4xl font-black mt-2">
             تم تسجيل طلبك بنجاح!
           </h1>
           <p className="text-xs sm:text-sm text-[var(--muted)] font-semibold">
-            شكراً ليك يا {order?.customerName || "بطل"} — فريق BOX &amp; HM
+            شكراً ليك يا {order?.customerName || "بطل"} — فريق Sprint
             هيراجع الطلب ويتواصل معاك لتأكيد الشحن.
           </p>
         </div>

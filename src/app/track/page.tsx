@@ -33,7 +33,7 @@ function TrackContent() {
   const initialCode = searchParams.get("code") || "";
   const { orders, findOrders } = useStore();
 
-  const [query, setQuery] = useState(initialCode || "BHM-1042");
+  const [query, setQuery] = useState(initialCode || "SPR-1042");
   const [searched, setSearched] = useState(true);
 
   useEffect(() => {
@@ -59,7 +59,7 @@ function TrackContent() {
           <p className="text-xs sm:text-sm text-[var(--muted)] font-semibold mt-1">
             اكتب رقم الأوردر (مثال:{" "}
             <span dir="ltr" className="font-num font-bold">
-              BHM-1042
+              SPR-1042
             </span>
             ) أو رقم الموبايل عشان تعرف شحنتك وصلت فين.
           </p>

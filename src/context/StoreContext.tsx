@@ -97,13 +97,13 @@ interface StoreContextValue {
 
 const StoreContext = createContext<StoreContextValue | undefined>(undefined);
 
-const CART_KEY = "boxhm_cart_v3";
-const WISHLIST_KEY = "boxhm_wishlist_v3";
-const ORDERS_KEY = "boxhm_orders_v3";
-const USER_KEY = "boxhm_user_v3";
+const CART_KEY = "sprint_cart_v3";
+const WISHLIST_KEY = "sprint_wishlist_v3";
+const ORDERS_KEY = "sprint_orders_v3";
+const USER_KEY = "sprint_user_v3";
 
 const SEEDED_ORDER: DemoOrder = {
-  id: "BHM-1042",
+  id: "SPR-1042",
   createdAt: "2026-12-12 · 04:15 PM",
   status: "shipping",
   customerName: "أحمد محمود",
@@ -291,7 +291,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       setPromoError("");
       showToast(`تم تفعيل خصم ${STORE_INFO.promoDiscountPercent}% بنجاح`);
     } else {
-      setPromoError("الكود غير صحيح — جرّب BOX10");
+      setPromoError("الكود غير صحيح — جرّب SPRINT10");
       setPromoApplied(false);
     }
   };
@@ -332,7 +332,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       afterDiscount
     );
     const newOrder: DemoOrder = {
-      id: `BHM-${Math.floor(1100 + Math.random() * 8800)}`,
+      id: `SPR-${Math.floor(1100 + Math.random() * 8800)}`,
       createdAt: "الآن — تم التأكيد",
       status: "received",
       customerName: payload.customerName,
@@ -375,7 +375,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   const loginDemo = (name: string, phone: string, governorate = "الغربية") => {
     setUser({ name: name.trim(), phone: phone.trim(), governorate });
-    showToast(`أهلاً بيك يا ${name.trim()} في BOX & HM`);
+    showToast(`أهلاً بيك يا ${name.trim()} في Sprint`);
   };
 
   const logoutDemo = () => {

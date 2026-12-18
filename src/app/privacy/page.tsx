@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "سياسة الخصوصية | BOX & HM",
+  title: "سياسة الخصوصية | Sprint",
 };
 
 export default function PrivacyPage() {
@@ -14,7 +14,7 @@ export default function PrivacyPage() {
 
         <div className="border-2 border-[var(--ink)] bg-[var(--paper-alt)] p-5 sm:p-8 space-y-4 text-sm leading-relaxed font-semibold text-[var(--ink-soft)]">
           <p>
-            نحترم خصوصية عملائنا في <strong>BOX &amp; HM</strong>. يتم استخدام
+            نحترم خصوصية عملائنا في <strong>Sprint</strong>. يتم استخدام
             بيانات الاسم ورقم الهاتف والعنوان فقط لتجهيز الأوردرات وتوصيلها عبر
             شركات الشحن المعتمدة.
           </p>

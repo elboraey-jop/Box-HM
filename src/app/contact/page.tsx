@@ -20,10 +20,10 @@ export default function ContactPage() {
     <div className="py-8 sm:py-14">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 space-y-8">
         <div className="border-b-[1.5px] border-[var(--ink)] pb-4">
-          <h1 className="text-3xl sm:text-5xl font-black">تواصل معنا وفروعنا</h1>
+          <h1 className="text-3xl sm:text-5xl font-black">تواصل معنا وفرعنا</h1>
           <p className="text-xs sm:text-sm text-[var(--muted)] font-semibold mt-1">
             متاحين يومياً للرد على استفسارات المقاسات والأوردرات على واتساب أو
-            داخل فروع سمنود.
+            داخل فرعنا في سمنود.
           </p>
         </div>
 
@@ -87,7 +87,7 @@ export default function ContactPage() {
                   <CheckCircle2 className="w-12 h-12 text-[var(--accent)] mx-auto" />
                   <h2 className="text-xl font-black">رسالتك وصلتنا بنجاح!</h2>
                   <p className="text-xs sm:text-sm text-[var(--muted)]">
-                    هيتواصل معاك فريق BOX &amp; HM في أقرب وقت على رقم{" "}
+                    هيتواصل معاك فريق Sprint في أقرب وقت على رقم{" "}
                     <span dir="ltr" className="font-num font-bold">
                       {phone}
                     </span>

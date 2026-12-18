@@ -29,7 +29,7 @@ export function Navbar() {
           <div className="w-9 h-9 md:w-10 md:h-10 rounded-full border-[1.5px] border-[var(--ink)] bg-[var(--ink)] overflow-hidden shrink-0">
             <Image
               src="/logo.jpg"
-              alt="BOX & HM"
+              alt="Sprint"
               width={40}
               height={40}
               className="w-full h-full object-cover"
@@ -38,7 +38,7 @@ export function Navbar() {
           </div>
           <div className="flex flex-col leading-none" dir="ltr">
             <span className="font-display text-base md:text-lg tracking-wider text-[var(--ink)]">
-              BOX &amp; HM
+              Sprint
             </span>
             <span className="font-num text-[10px] font-semibold tracking-wider text-[var(--muted)]">
               MEN&apos;S SNEAKERS

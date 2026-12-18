@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "سياسة الاستبدال والاسترجاع | BOX & HM",
+  title: "سياسة الاستبدال والاسترجاع | Sprint",
 };
 
 export default function RefundPolicyPage() {
@@ -33,7 +33,7 @@ export default function RefundPolicyPage() {
             <p>
               إذا كان المقاس غير مناسب بعد الاستلام، يمكنك طلب استبدال المقاس
               خلال <span dir="ltr" className="font-num">48</span> ساعة عبر الواتساب (
-              <span dir="ltr" className="font-num">01064445727</span>) أو في فروعنا
+              <span dir="ltr" className="font-num">01500070055</span>) أو في فروعنا
               بسمنود، بشرط أن يكون الشوز بحالته الجديدة وبالبوكس والملحقات كاملة
               دون استخدام خارجي.
             </p>
@@ -43,7 +43,7 @@ export default function RefundPolicyPage() {
               <span dir="ltr" className="font-num">3.</span> عيوب الصناعة
             </h2>
             <p>
-              في حال وجود أي عيب صناعة ظاهر، يتحمل متجر BOX &amp; HM تكاليف
+              في حال وجود أي عيب صناعة ظاهر، يتحمل متجر Sprint تكاليف
               الشحن والاستبدال بالكامل.
             </p>
           </div>

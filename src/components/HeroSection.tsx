@@ -56,7 +56,7 @@ export function HeroSection() {
 
               <h1 className="relative z-10 font-display uppercase leading-[0.86] tracking-[0.01em] select-none text-center lg:text-left">
                 <span className="block text-[clamp(3.4rem,15vw,8.2rem)] text-[var(--ink)]">
-                  BOX &amp; HM
+                  Sprint
                 </span>
                 <span className="block text-[clamp(2.9rem,13vw,7.4rem)] text-stroke-ink -mt-1 sm:-mt-2">
                   SNEAKERS

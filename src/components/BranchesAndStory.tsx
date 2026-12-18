@@ -35,7 +35,7 @@ export function BranchesAndStory() {
               dir="ltr"
               className="font-num text-xs font-bold text-[var(--paper)]/70"
             >
-              @box.hm
+              @sprint.for.shoes
             </span>
           </div>
 
@@ -71,20 +71,22 @@ export function BranchesAndStory() {
               <span>إنستجرام</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
-            <a
-              href={STORE_INFO.facebookUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="min-h-[42px] px-4 border border-[var(--paper)]/40 text-[var(--paper)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors text-xs font-bold flex items-center justify-center gap-1.5"
-            >
-              <span>فيسبوك</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
+            {STORE_INFO.facebookUrl && (
+              <a
+                href={STORE_INFO.facebookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-[42px] px-4 border border-[var(--paper)]/40 text-[var(--paper)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors text-xs font-bold flex items-center justify-center gap-1.5"
+              >
+                <span>فيسبوك</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            )}
           </div>
         </div>
 
-        {/* 2 Samannoud Branches — Side-by-Side on Mobile too */}
-        <div className="grid grid-cols-2 gap-2.5 sm:gap-6">
+        {/* Samannoud Branch */}
+        <div className="grid grid-cols-1 gap-2.5 sm:gap-6">
           {STORE_INFO.branches.map((branch) => {
             const waBranch = `https://wa.me/${STORE_INFO.whatsappNumber}?text=${encodeURIComponent(
               `السلام عليكم، بسأل على مواعيد وتوافر المقاسات في ${branch.nameAr}`

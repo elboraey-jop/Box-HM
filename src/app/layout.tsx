@@ -27,9 +27,9 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "BOX & HM — Men's Sneakers",
+  title: "Sprint — Men's Sneakers",
   description:
-    "متجر BOX & HM للشوزات الرجالي في سمنود — الغربية. توصيل لجميع محافظات مصر مع المعاينة قبل الاستلام.",
+    "متجر Sprint للشوزات الرجالي في سمنود — الغربية. توصيل لجميع محافظات مصر مع المعاينة قبل الاستلام.",
 };
 
 export const viewport: Viewport = {

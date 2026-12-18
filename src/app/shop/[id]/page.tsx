@@ -15,10 +15,10 @@ export async function generateMetadata({
   const { id } = await params;
   const product = getProductById(id);
   if (!product) {
-    return { title: "المنتج غير موجود | BOX & HM" };
+    return { title: "المنتج غير موجود | Sprint" };
   }
   return {
-    title: `${product.nameEn} | BOX & HM`,
+    title: `${product.nameEn} | Sprint`,
     description: product.descriptionAr,
   };
 }

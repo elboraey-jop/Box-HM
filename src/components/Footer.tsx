@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ExternalLink, MessageCircle, Send } from "lucide-react";
+import { ExternalLink, MessageCircle } from "lucide-react";
 import { STORE_INFO } from "@/data/store";
 
 export function Footer() {
@@ -14,7 +14,7 @@ export function Footer() {
               <div className="w-11 h-11 rounded-full border border-[var(--paper)]/40 overflow-hidden bg-[var(--ink)]">
                 <Image
                   src="/logo.jpg"
-                  alt="BOX & HM"
+                  alt="Sprint"
                   width={44}
                   height={44}
                   className="w-full h-full object-cover"
@@ -25,7 +25,7 @@ export function Footer() {
                   dir="ltr"
                   className="font-display text-2xl tracking-wider block leading-none"
                 >
-                  BOX &amp; HM
+                  Sprint
                 </span>
                 <span className="text-xs text-[var(--paper)]/70 font-bold">
                   شوزات رجالي · سمنود
@@ -128,15 +128,6 @@ export function Footer() {
                 </span>
               </a>
               <a
-                href={STORE_INFO.telegramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="min-h-[42px] px-3 border border-[var(--paper)]/30 text-[var(--paper)] font-bold text-xs flex items-center justify-center gap-1.5 hover:border-[var(--accent)]"
-              >
-                <Send className="w-3.5 h-3.5" />
-                <span>قناة الأسعار</span>
-              </a>
-              <a
                 href={STORE_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -145,15 +136,17 @@ export function Footer() {
                 <span>إنستجرام</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
-              <a
-                href={STORE_INFO.facebookUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="min-h-[42px] px-3 border border-[var(--paper)]/30 text-[var(--paper)] font-bold text-xs flex items-center justify-center gap-1.5 hover:border-[var(--accent)]"
-              >
-                <span>فيسبوك</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
+              {STORE_INFO.facebookUrl && (
+                <a
+                  href={STORE_INFO.facebookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="min-h-[42px] px-3 border border-[var(--paper)]/30 text-[var(--paper)] font-bold text-xs flex items-center justify-center gap-1.5 hover:border-[var(--accent)]"
+                >
+                  <span>فيسبوك</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -162,7 +155,7 @@ export function Footer() {
           className="pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] sm:text-xs text-[var(--paper)]/55 font-num font-semibold text-center"
           dir="ltr"
         >
-          <span>© 2026 BOX &amp; HM · MEN&apos;S SNEAKERS</span>
+          <span>© 2026 Sprint · MEN&apos;S SNEAKERS</span>
           <span>SAMANNOUD, GHARBIYA — EGYPT</span>
         </div>
       </div>

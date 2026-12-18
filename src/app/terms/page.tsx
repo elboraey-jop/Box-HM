@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "الشروط والأحكام | BOX & HM",
+  title: "الشروط والأحكام | Sprint",
 };
 
 export default function TermsPage() {
@@ -15,7 +15,7 @@ export default function TermsPage() {
         <div className="border-2 border-[var(--ink)] bg-[var(--paper-alt)] p-5 sm:p-8 space-y-4 text-sm leading-relaxed font-semibold text-[var(--ink-soft)]">
           <p>
             <span dir="ltr" className="font-num">1.</span> جميع المنتجات
-            المعروضة في متجر BOX &amp; HM هي شوزات رجالي مختارة بعناية وموضح
+            المعروضة في متجر Sprint هي شوزات رجالي مختارة بعناية وموضح
             مواصفات وسعر كل موديل بشكل صريح.
           </p>
           <p>

@@ -45,7 +45,7 @@ export interface SneakerProduct {
 export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   {
     id: "jordan-travis-mocha",
-    sku: "BHM-01",
+    sku: "SPR-01",
     code: "01",
     nameEn: "AIR JORDAN 1 × TRAVIS MOCHA",
     brand: "Nike",
@@ -96,7 +96,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "adidas-campus-black",
-    sku: "BHM-02",
+    sku: "SPR-02",
     code: "02",
     nameEn: "ADIDAS CAMPUS 00S BLACK",
     brand: "Adidas",
@@ -147,7 +147,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "nike-p6000-silver",
-    sku: "BHM-03",
+    sku: "SPR-03",
     code: "03",
     nameEn: "NIKE P-6000 METALLIC",
     brand: "Nike",
@@ -189,7 +189,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "nb-9060-white",
-    sku: "BHM-04",
+    sku: "SPR-04",
     code: "04",
     nameEn: "NEW BALANCE 9060 TRIPLE WHITE",
     brand: "New Balance",
@@ -231,7 +231,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "adidas-samba-cream",
-    sku: "BHM-05",
+    sku: "SPR-05",
     code: "05",
     nameEn: "ADIDAS SAMBA OG CREAM",
     brand: "Adidas",
@@ -271,7 +271,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "nike-vomero-5",
-    sku: "BHM-06",
+    sku: "SPR-06",
     code: "06",
     nameEn: "NIKE ZOOM VOMERO 5",
     brand: "Nike",
@@ -312,7 +312,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "asics-gel-nyc",
-    sku: "BHM-07",
+    sku: "SPR-07",
     code: "07",
     nameEn: "ASICS GEL-NYC CREAM",
     brand: "Asics",
@@ -352,7 +352,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "dior-b22-white",
-    sku: "BHM-08",
+    sku: "SPR-08",
     code: "08",
     nameEn: "DIOR B22 TECHNICAL WHITE",
     brand: "Dior",
@@ -393,7 +393,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "vans-knu-skool",
-    sku: "BHM-09",
+    sku: "SPR-09",
     code: "09",
     nameEn: "VANS KNU SKOOL BLACK",
     brand: "Vans",
@@ -433,7 +433,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "nb-574-sand",
-    sku: "BHM-10",
+    sku: "SPR-10",
     code: "10",
     nameEn: "NEW BALANCE 574 SAND",
     brand: "New Balance",
@@ -473,7 +473,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "nb-530-white",
-    sku: "BHM-11",
+    sku: "SPR-11",
     code: "11",
     nameEn: "NEW BALANCE 530 PURE WHITE",
     brand: "New Balance",
@@ -504,7 +504,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
         city: "سمنود",
         rating: 5,
         date: "منذ يومين",
-        comment: "ممتاز وخفيف جداً والتعامل في فرع HM محترم أوي.",
+        comment: "ممتاز وخفيف جداً والتعامل في فرع Sprint محترم أوي.",
         sizeBought: 42,
       },
     ],
@@ -513,7 +513,7 @@ export const SNEAKER_PRODUCTS: SneakerProduct[] = [
   },
   {
     id: "adidas-forum-84",
-    sku: "BHM-12",
+    sku: "SPR-12",
     code: "12",
     nameEn: "ADIDAS FORUM 84 LOW",
     brand: "Adidas",
